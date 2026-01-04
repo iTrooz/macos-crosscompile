@@ -15,3 +15,8 @@ set(ENV{VCPKG_TOOLCHAIN} "/vcpkg/scripts/toolchains/osx.cmake")
 
 set(VCPKG_C_FLAGS "-stdlib=libc++")
 set(VCPKG_CXX_FLAGS "-stdlib=libc++")
+
+set(VCPKG_OSX_DEPLOYMENT_TARGET "11" CACHE STRING "" FORCE)
+set(VCPKG_C_FLAGS "-mmacosx-version-min=11")
+set(VCPKG_CXX_FLAGS "-mmacosx-version-min=11")
+set(ENV{MACOSX_DEPLOYMENT_TARGET} "11")
