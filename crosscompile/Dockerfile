@@ -14,7 +14,7 @@ RUN --mount=type=cache,target=/var/lib/apt/lists/ export DEBIAN_FRONTEND=noninte
     export TZ=Etc/UTC &&\
     dpkg --add-architecture i386 &&\
     apt update &&\
-    apt -y install lsb-release build-essential python3 python3-pip git wget zip unzip pkg-config curl ninja-build software-properties-common gnupg libssl-dev ccache
+    apt -y install lsb-release build-essential python3 python3-pip git wget zip unzip pkg-config curl ninja-build autoconf autoconf-archive automake libtool software-properties-common gnupg libssl-dev ccache
 
 # Install clang 20
 RUN --mount=type=cache,target=/var/lib/apt/lists/ wget https://apt.llvm.org/llvm.sh && chmod +x llvm.sh && ./llvm.sh 21 &&\
